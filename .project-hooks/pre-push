@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if ! command -v shipguard >/dev/null 2>&1; then
+    printf '%s\n' 'ShipGuard is required for pushes. Install shipguard==0.7.0 and Gitleaks 8.30.1.' >&2
+    exit 1
+fi
+
+exec shipguard scan-pre-push "$@" --path .

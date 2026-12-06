@@ -64,7 +64,7 @@ omit = ["tests/*"]
 
 [tool.coverage.report]
 # Baseline established 2026-07-21: total 58%, pg-marked tests run reliably in
-# CI against the service container (see docs/audits/2026-07-21-production-ready.md).
+# CI against the service container.
 # Floor at 50 — well below current total, gives headroom for new code without
 # hiding a regression. Bump after src/server.py (48%) coverage grows.
 fail_under = 50
