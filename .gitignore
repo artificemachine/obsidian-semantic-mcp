@@ -71,6 +71,12 @@ nul
 # Active session handoff — working state, not public documentation
 HANDOFF.md
 
+# Local audit reports and operator plans
+/docs/audits/
+/docs/private/
+/docs/AUDIT-*.md
+/docs/PLAN-caasiopeia-retrieval-delegation.md
+
 # ── /to-agents backup files ──
 # Duplicates what git history already preserves; never commit these.
 .to-agents/

@@ -460,3 +460,5 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - 2026-11-05: docs(setup): credit Nous Research Hermes Agent as inspiration for the interactive setup wizard.
 
 - 2026-11-05: docs: align setup mode guidance, retrieval architecture and diagnostic examples with the implementation.
+
+- 2026-12-06: Keep operator plans and audit reports local, use neutral network examples, and add ShipGuard pre-push checks.
