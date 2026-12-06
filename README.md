@@ -637,12 +637,12 @@ If WSL2 isn't an option, `osm init` can generate a `docker-compose.override.yml`
 ```bash
 # NFS (one or more vaults; entries use host:/export/path)
 osm init --mode 3 \
-  --vault 10.0.0.1:/exports/coredev \
+  --vault nas.example.com:/exports/coredev \
   --vault-fs nfs
 
 # CIFS / SMB
 osm init --mode 3 \
-  --vault //nas.local/share/coredev \
+  --vault //nas.example.com/share/coredev \
   --vault-fs cifs \
   --vault-cifs-user alice --vault-cifs-pass 'secret'
 ```
