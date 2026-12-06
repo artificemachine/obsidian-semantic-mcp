@@ -464,3 +464,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - 2026-12-06: Keep operator plans and audit reports local, use neutral network examples, and add ShipGuard pre-push checks.
 
 - CI: Check every incoming commit with ShipGuard and Gitleaks before merging.
+- CI: Put the verified Gitleaks binary on the runner path for ShipGuard.

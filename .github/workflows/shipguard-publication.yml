@@ -33,6 +33,7 @@ jobs:
           printf '%s  %s\n' \
             551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb "$archive" | sha256sum --check
           tar -xzf "$archive" -C "$RUNNER_TEMP" gitleaks
+          printf "%s\n" "$RUNNER_TEMP" >> "$GITHUB_PATH"
 
       - name: Scan every incoming commit
         env:
